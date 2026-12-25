@@ -1,0 +1,22 @@
+{
+  "label": "local-v2-agents",
+  "ok": true,
+  "total_s": 40.0,
+  "subs": [
+    {
+      "tag": "math",
+      "lane": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "ok": true,
+      "because": "measured math score 1.00 (auto-cap ledger)"
+    },
+    {
+      "tag": "code",
+      "lane": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "ok": true,
+      "because": "measured code score 0.00 (auto-cap ledger)"
+    }
+  ],
+  "synth_chars": 674,
+  "synth_head": "Burn rate:\n\n\\[\n\\frac{120\\text{ kg}}{45\\text{ s}}=\\frac{8}{3}\\text{ kg/s}\\approx 2.6667\\text{ kg/s}\n\\]\n\nPython function (starts from 5000 kg, burns exa",
+  "synth_has_burn_rate": true
+}

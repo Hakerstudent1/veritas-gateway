@@ -1,0 +1,29 @@
+{
+  "target": "VERITAS v4.2 (protocol-exact agent release)",
+  "ts": "2026-12-19",
+  "xv_math": { "passed": 8, "total": 8 },
+  "reasoning": {
+    "batball": true,
+    "syllogism": true,
+    "transitive": true,
+    "note": "bat-ball + syllogism failed pre-fix (trap classifier + storm latency); fixed live and re-verified: 50 by 3/3 self-consistency, NO by 3/3, YES on transitive"
+  },
+  "code_xv": { "js": true, "python": true, "note": "node --check + py_compile execution-verified" },
+  "head_to_head": {
+    "questions": 6,
+    "veritas_auto": { "correct": 6, "total": 6 },
+    "raw_pollinations_openai_fast": { "correct": 0, "total": 6, "free_tier_storms": 18, "storm_note": "402/timeout events the RAW arm hit on every single question; the gateway absorbed the same storms invisibly and answered 6/6" },
+    "raw_zai_glm": { "correct": 5, "total": 6, "note": "one arithmetic slip: 2500 with 12% discount answered 2250 (want 2200)" }
+  },
+  "post_fix_verification": {
+    "batball": "PASS got=50 want=50 (3/3 self-consistency, 57s board turn)",
+    "syllogism": "PASS NO (3/3 self-consistency)",
+    "h2h_samples": "PASS 3/3 (19*3+6=63 in 422ms, 15% of 480=72 in 396ms, 3000-25%=2250 in 46s parked window)"
+  },
+  "stream_speed": { "ttft_ms": 2575, "tok_per_sec": 80, "est_tokens": 206, "wall_sec": 2.6, "healthy_window_ms": 400 },
+  "parallel_burst": { "ok": 4, "total": 4, "wall_ms": 10117 },
+  "units": "t72 22/22 · t73 live 10/10 · engine 26/26 · t57 34/34 · t61 38/38 · t64 28/28 · t71 25/25",
+  "red_team_fixes": 11,
+  "composite_score": 100,
+  "grade": "A+"
+}

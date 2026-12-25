@@ -1,0 +1,42 @@
+{
+  "ts": "2026-12-18 19:16:35",
+  "levels": [
+    {
+      "level": 5,
+      "turns": 10,
+      "success": 10,
+      "success_rate": 100.0,
+      "correct_rate": 100.0,
+      "p50_s": 1.76,
+      "p95_s": 5.42,
+      "max_s": 5.42,
+      "http_errors": {}
+    },
+    {
+      "level": 10,
+      "turns": 20,
+      "success": 20,
+      "success_rate": 100.0,
+      "correct_rate": 100.0,
+      "p50_s": 2.0,
+      "p95_s": 8.87,
+      "max_s": 8.87,
+      "http_errors": {}
+    },
+    {
+      "level": 20,
+      "turns": 20,
+      "success": 20,
+      "success_rate": 100.0,
+      "correct_rate": 95.0,
+      "p50_s": 2.27,
+      "p95_s": 12.13,
+      "max_s": 12.13,
+      "http_errors": {}
+    }
+  ],
+  "total_turns": 50,
+  "total_success": 50,
+  "overall_success_rate": 100.0,
+  "overall_correct_rate": 98.0
+}

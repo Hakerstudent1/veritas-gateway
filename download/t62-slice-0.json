@@ -1,0 +1,54 @@
+{
+  "target": "LOCAL VERITAS v3.2 (whole-parameters + self-consistency + persona board + 3 new XV classes)",
+  "ts": "2026-12-19T16:09:57.091Z",
+  "slice": {
+    "start": 0,
+    "count": 3
+  },
+  "capability": {
+    "pass": 3,
+    "total": 3,
+    "verdict": "3/3"
+  },
+  "avgTurnMs": 17339,
+  "results": [
+    {
+      "id": "xv-unit-price",
+      "class": "math/xv-unit-price (NEW)",
+      "ok": true,
+      "ms": 48840,
+      "veritas": "xv-pass (12*3.5=42, verified by execution)",
+      "params": "xv: temp 0 (deterministic), 2048-token floor",
+      "status": 200,
+      "excerpt": "To find the total cost, you multiply the number of notebooks by the price per notebook.\n\n12 notebooks × $3.50 per notebook = $42.00\n\nRESULT: 42"
+    },
+    {
+      "id": "xv-speed-distance",
+      "class": "math/xv-speed (NEW)",
+      "ok": true,
+      "ms": 1126,
+      "veritas": "xv-pass (60*3.5=210, verified by execution)",
+      "params": "xv: temp 0 (deterministic), 2048-token floor",
+      "status": 200,
+      "excerpt": "To find the distance the train travels, we use the formula:\n\nDistance = Speed × Time\n\nGiven:\n- Speed = 60 km/h\n- Time = 3.5 hours\n\nCalculation:\nDistance = 60 km"
+    },
+    {
+      "id": "xv-simple-interest",
+      "class": "math/xv-interest (NEW)",
+      "ok": true,
+      "ms": 2050,
+      "veritas": "xv-pass (5000*(1+0.04*3)=5600.000000000001, verified by execution)",
+      "params": "xv: temp 0 (deterministic), 2048-token floor",
+      "status": 200,
+      "excerpt": "To calculate the total amount Sara owes back, we will use the formula for simple interest:\n\n**Total Amount = Principal + Interest**\n\nWhere:\n*   **Principal (P)*"
+    },
+    {
+      "id": "memory-repeat",
+      "class": "memory",
+      "ok": true,
+      "ms": 4,
+      "veritas": "memory-hit (proof=xv, verified 11s ago, hit #1)",
+      "excerpt": "To find the total cost, you multiply the number of notebooks by the price per notebook.\n\n12 notebook"
+    }
+  ]
+}

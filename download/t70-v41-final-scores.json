@@ -1,0 +1,17 @@
+{
+  "target": "VERITAS v4.1 (Tools Synthesis Bridge — OpenCode agent backend over the free pool)",
+  "ts": "2026-12-19",
+  "tools_live_bench": {
+    "passed": 4,
+    "total": 4,
+    "rate": 100,
+    "full_roundtrip": true,
+    "parallel_agents": "6/6 in 2822ms"
+  },
+  "bridge_units": "25/25 (t71: split markers, fenced calls, nested braces, unknown names, translation fidelity)",
+  "regression_suites": "t57 34/34 · t61 38/38 · t64 28/28 · engine 23/23 — green after the bridge",
+  "url_fix": "keyed-provider URLs were missing /chat/completions (env + dashboard) — fixed; keys added later will actually serve",
+  "v1_mirror": "/v1 and /api/v1 both served (OpenCode-style baseURL works)",
+  "composite_score": 100,
+  "grade": "A+"
+}

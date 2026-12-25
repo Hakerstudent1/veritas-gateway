@@ -1,0 +1,36 @@
+{
+  "target": "cloud",
+  "base": "https://astra-gateway-4sbf.zai-ai.site/api/v1",
+  "passed": 3,
+  "total": 3,
+  "sum_gen_s": 34.5,
+  "results": [
+    {
+      "name": "todo-cli",
+      "ok": true,
+      "s": 25.02,
+      "served": "auto",
+      "reason": "exit=0 stdout='P1-OK 36' stderr=''",
+      "code_chars": 2637,
+      "wall_s": 41.3
+    },
+    {
+      "name": "http-api",
+      "ok": true,
+      "s": 2.69,
+      "served": "auto",
+      "reason": "exit=0 stdout='P2-OK 35711' stderr=''",
+      "code_chars": 1592,
+      "wall_s": 2.8
+    },
+    {
+      "name": "json-tool",
+      "ok": true,
+      "s": 6.77,
+      "served": "auto",
+      "reason": "exit=0 stdout=\"P3-OK validate-out INVALID\\n- Missing required key: 'version\" stderr=''",
+      "code_chars": 3653,
+      "wall_s": 6.9
+    }
+  ]
+}

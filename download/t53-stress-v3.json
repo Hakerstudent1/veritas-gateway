@@ -1,0 +1,23 @@
+{
+  "ts": "2026-12-18 20:24:38",
+  "levels": [
+    {
+      "level": 5,
+      "turns": 10,
+      "success_rate": 100.0,
+      "correct_rate": 100.0,
+      "p50_s": 1.33,
+      "p95_s": 4.84
+    },
+    {
+      "level": 10,
+      "turns": 20,
+      "success_rate": 100.0,
+      "correct_rate": 100.0,
+      "p50_s": 0.98,
+      "p95_s": 3.5
+    }
+  ],
+  "total_turns": 30,
+  "note": "v3 stress regression with 8s inter-round cooldown (free-pool protection)"
+}

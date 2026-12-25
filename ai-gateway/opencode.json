@@ -1,0 +1,48 @@
+// VERITAS gateway — OpenCode client config.
+// Drop this into your project as `opencode.json` and OpenCode builds
+// anything on the free pool, with full tool calling (bash/read/edit/grep)
+// via the gateway's Tools Synthesis Bridge.
+//
+//   provider "veritas"  → http://localhost:3000/v1 (OpenAI-compatible)
+//   model "auto"        → VERITAS intelligence layer picks the lane,
+//                         verifies math by execution, votes reasoning,
+//                         and synthesizes tool calls on lanes with none.
+//
+// The play key is the operator key printed by the gateway at boot
+// (audit-key.txt) — never committed to the repo. Paste YOUR key below
+// after booting the gateway once (cat audit-key.txt).
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": {
+    "providerID": "veritas",
+    "model": "auto"
+  },
+  "small_model": {
+    "providerID": "veritas",
+    "model": "auto"
+  },
+  "provider": {
+    "veritas": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "VERITAS gateway (free pool, tools synthesized)",
+      "options": {
+        "baseURL": "http://localhost:3000/api/v1",
+        "apiKey": "PASTE-YOUR-PLAY-KEY-HERE"
+      },
+      "models": {
+        "auto": {
+          "name": "VERITAS auto — XV verification + consensus + tools synthesis",
+          "tool_call": true,
+          "attachment": true,
+          "temperature": true,
+          "reasoning": true
+        },
+        "gpt-6.3-astra": { "name": "GPT-6.3 Astra (flagship alias)", "tool_call": true, "attachment": true, "temperature": true },
+        "gpt-5.6-luna": { "name": "GPT-5.6 Luna (fast alias)", "tool_call": true, "attachment": true, "temperature": true },
+        "claude-opus-5.5": { "name": "Claude Opus 5.5 (alias)", "tool_call": true, "attachment": true, "temperature": true },
+        "gemini-4-argon": { "name": "Gemini 4 Argon (alias)", "tool_call": true, "attachment": true, "temperature": true },
+        "deepseek-v4-pro": { "name": "DeepSeek V4 Pro (alias)", "tool_call": true, "attachment": true, "temperature": true }
+      }
+    }
+  }
+}

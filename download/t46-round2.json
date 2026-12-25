@@ -1,0 +1,81 @@
+{
+  "vision": {
+    "http": 200,
+    "s": 1.55,
+    "ok": true,
+    "text": "A yellow square is on the left and a green oval is on the right, both on a blue background."
+  },
+  "math_lanes": {
+    "auto": {
+      "ok": false,
+      "got": 1023.0,
+      "s": 20.97,
+      "served": "auto"
+    },
+    "gpt-6.3-astra": {
+      "ok": false,
+      "got": 391.0,
+      "s": 0.49,
+      "served": "gpt-6.3-astra"
+    },
+    "gpt-6-luna": {
+      "ok": false,
+      "got": 470.5,
+      "s": 0.51,
+      "served": "gpt-6-luna"
+    },
+    "nvidia/nemotron-3-ultra-550b-a55b": {
+      "ok": false,
+      "got": 493.0,
+      "s": 18.4,
+      "served": "nvidia/nemotron-3-ultra-550b-a55b"
+    },
+    "zai/glm-4-plus": {
+      "ok": false,
+      "got": 481.0,
+      "s": 0.44,
+      "served": "zai/glm-4-plus"
+    },
+    "Qwen3.5-397B-A17B": {
+      "ok": true,
+      "got": 448.0,
+      "s": 2.74,
+      "served": "Qwen3.5-397B-A17B"
+    },
+    "deep-think": {
+      "ok": true,
+      "got": 448.0,
+      "s": 1.64,
+      "served": "deep-think"
+    }
+  },
+  "logic_lanes": {
+    "auto": {
+      "ok": true,
+      "got_text": "0.05",
+      "s": 20.58,
+      "served": "auto"
+    },
+    "gpt-6.3-astra": {
+      "ok": true,
+      "got_text": "0.05",
+      "s": 1.92,
+      "served": "gpt-6.3-astra"
+    },
+    "nvidia/nemotron-3-ultra-550b-a55b": {
+      "ok": true,
+      "got_text": "0.05",
+      "s": 20.85,
+      "served": "nvidia/nemotron-3-ultra-550b-a55b"
+    },
+    "deep-think": {
+      "ok": true,
+      "got_text": "0.05",
+      "s": 4.35,
+      "served": "deep-think"
+    }
+  },
+  "pool_refresh": {
+    "error": "unreadable"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "target": "LOCAL VERITAS v3.2 (whole-parameters + self-consistency + persona board + 3 new XV classes)",
+  "ts": "2026-12-19T16:11:11.247Z",
+  "slice": {
+    "start": 3,
+    "count": 4
+  },
+  "capability": {
+    "pass": 4,
+    "total": 4,
+    "verdict": "4/4"
+  },
+  "avgTurnMs": 13094,
+  "results": [
+    {
+      "id": "xv-percent-tax",
+      "class": "math/xv-percent (t60 class)",
+      "ok": true,
+      "ms": 50904,
+      "veritas": "xv-pass (80*(1-0.15)*(1+0.1)=74.80000000000001, verified by execution)",
+      "params": "xv: temp 0 (deterministic), 2048-token floor",
+      "status": 200,
+      "excerpt": "1.  **Calculate the discount amount:**\n    $80 * 15% = $80 * 0.15 = $12\n\n2.  **Calculate the price after the discount:**\n    $80 - $12 = $68\n\n3.  **Calculate th"
+    },
+    {
+      "id": "xv-direct-arith",
+      "class": "math/xv-direct",
+      "ok": true,
+      "ms": 777,
+      "veritas": "xv-ground-truth (both lanes wrong; gateway computed 17*23 + 456/8=448 by execution, disclosed)",
+      "params": "xv: temp 0 (deterministic), 2048-token floor",
+      "status": 200,
+      "excerpt": "The answer is 448."
+    },
+    {
+      "id": "know-capital",
+      "class": "knowledge",
+      "ok": true,
+      "ms": 330,
+      "veritas": "plain (no verifiable structure; lane answer ships as-is)",
+      "params": "general: temp 0.7, 4096-token floor",
+      "status": 200,
+      "excerpt": "Canberra"
+    },
+    {
+      "id": "know-planet",
+      "class": "knowledge",
+      "ok": true,
+      "ms": 365,
+      "veritas": "plain (no verifiable structure; lane answer ships as-is)",
+      "params": "general: temp 0.7, 4096-token floor",
+      "status": 200,
+      "excerpt": "Mars"
+    }
+  ]
+}

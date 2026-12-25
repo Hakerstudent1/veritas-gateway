@@ -1,0 +1,22 @@
+{
+  "label": "cloud-v1-agents",
+  "ok": true,
+  "total_s": 4.5,
+  "subs": [
+    {
+      "tag": null,
+      "lane": "zai/zai/glm-4-plus",
+      "ok": true,
+      "because": ""
+    },
+    {
+      "tag": null,
+      "lane": "zai/zai/glm-4-plus",
+      "ok": true,
+      "because": ""
+    }
+  ],
+  "synth_chars": 817,
+  "synth_head": "The burn rate is calculated as follows:\n\nBurn Rate = Total Fuel / Burn Time = 120 kg / 45 s = 2.67 kg/s (approximately 8/3 kg/s exactly)\n\nHere's the P",
+  "synth_has_burn_rate": true
+}

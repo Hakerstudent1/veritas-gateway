@@ -1,0 +1,161 @@
+{
+  "ts": "2026-12-18 22:37:39",
+  "results": [
+    {
+      "cat": "arith",
+      "name": "17*23+456/8",
+      "ok": true,
+      "answered": true,
+      "s": 0.01,
+      "mech": "memory-hit (proof=xv, verified 5130s ago, hit #10)",
+      "head": "The answer is 448."
+    },
+    {
+      "cat": "arith",
+      "name": "12*12+6/3",
+      "ok": false,
+      "answered": true,
+      "s": 0.73,
+      "mech": "xv-ground-truth (both lanes wrong; gateway computed 12*12 + 6/3=146 by execution",
+      "head": "The answer is 146."
+    },
+    {
+      "cat": "arith",
+      "name": "percent-chain",
+      "ok": true,
+      "answered": true,
+      "s": 0.46,
+      "mech": "xv-pass (80*(1-0.15)*1.10=74.80000000000001, verified by execution)",
+      "head": "74.8\nRESULT: 74.8"
+    },
+    {
+      "cat": "wordmath",
+      "name": "percent-tax",
+      "ok": true,
+      "answered": true,
+      "s": 0.83,
+      "mech": "xv-intercept (lane said 68.12, truth 80*(1-0.15)*(1+0.1)=74.80000000000001   re-",
+      "head": "74.8"
+    },
+    {
+      "cat": "wordmath",
+      "name": "batball",
+      "ok": false,
+      "answered": true,
+      "s": 0.05,
+      "mech": "plain (no verifiable structure; lane answer ships as-is)",
+      "head": "74.8"
+    },
+    {
+      "cat": "reason",
+      "name": "undistributed-middle",
+      "ok": false,
+      "answered": true,
+      "s": 45.07,
+      "mech": "board-no-quorum (single answering lane; primary answer ships unvoted, disclosed)",
+      "head": "74.8"
+    },
+    {
+      "cat": "reason",
+      "name": "lakes-trap",
+      "ok": false,
+      "answered": true,
+      "s": 45.44,
+      "mech": "board-no-quorum (single answering lane; primary answer ships unvoted, disclosed)",
+      "head": "NO. The conclusion does not logically follow.\nRESULT: 0"
+    },
+    {
+      "cat": "fact",
+      "name": "capital-aus",
+      "ok": true,
+      "answered": true,
+      "s": 0.4,
+      "mech": "plain (no verifiable structure; lane answer ships as-is)",
+      "head": "Canberra"
+    },
+    {
+      "cat": "fact",
+      "name": "red-planet",
+      "ok": true,
+      "answered": true,
+      "s": 0.39,
+      "mech": "plain (no verifiable structure; lane answer ships as-is)",
+      "head": "Mars"
+    },
+    {
+      "cat": "code",
+      "name": "fizzbuzz",
+      "ok": true,
+      "answered": true,
+      "s": 1.03,
+      "mech": "plain (no verifiable structure; lane answer ships as-is)",
+      "head": "```python\ndef fizzbuzz(n):\n    result = []\n    for i in range(1, n + 1):\n       "
+    },
+    {
+      "cat": "code",
+      "name": "reverse-str",
+      "ok": true,
+      "answered": true,
+      "s": 0.48,
+      "mech": "plain (no verifiable structure; lane answer ships as-is)",
+      "head": "```javascript\ns.split('').reverse().join('');\n```"
+    },
+    {
+      "cat": "multiturn",
+      "name": "carry-17*3",
+      "ok": true,
+      "answered": true,
+      "s": 0.34,
+      "mech": "plain (no verifiable structure; lane answer ships as-is)",
+      "head": "51"
+    },
+    {
+      "cat": "memory",
+      "name": "repeat-hit",
+      "ok": true,
+      "answered": true,
+      "s": 0.002,
+      "mech": "memory-hit (proof=xv, verified 5225s ago, hit #11)",
+      "head": "The answer is 448."
+    }
+  ],
+  "burst": [
+    {
+      "ok": true,
+      "correct": true,
+      "s": 0.03,
+      "mech": "memory-hit (proof=xv, verified 5225s ago"
+    },
+    {
+      "ok": true,
+      "correct": false,
+      "s": 0.1,
+      "mech": "plain (no verifiable structure; lane ans"
+    },
+    {
+      "ok": true,
+      "correct": false,
+      "s": 0.12,
+      "mech": "plain (no verifiable structure; lane ans"
+    },
+    {
+      "ok": true,
+      "correct": true,
+      "s": 0.17,
+      "mech": "xv-ground-truth (both lanes wrong; gatew"
+    },
+    {
+      "ok": true,
+      "correct": true,
+      "s": 0.39,
+      "mech": "plain (no verifiable structure; lane ans"
+    },
+    {
+      "ok": true,
+      "correct": true,
+      "s": 0.41,
+      "mech": "xv-pass (9*9 + 19=100, verified by execu"
+    }
+  ],
+  "burst_wall_s": 0.4
+}

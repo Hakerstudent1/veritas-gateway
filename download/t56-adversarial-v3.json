@@ -1,0 +1,82 @@
+{
+  "ts": "2026-12-18 20:23:27",
+  "results": [
+    {
+      "name": "math-cascade",
+      "ok": true,
+      "s": 3.27,
+      "mech": "xv-fixed (lane said 499.5, escalated lane computed 17*23 + 456/8=448 correctly)",
+      "head": "448"
+    },
+    {
+      "name": "math-percent-tax",
+      "ok": false,
+      "s": 3.55,
+      "mech": "(none)",
+      "head": ""
+    },
+    {
+      "name": "reason-undistributed-middle",
+      "ok": true,
+      "s": 5.92,
+      "mech": "consensus-2of3 (4/4 lanes agreed on \"yes:false\" (winner: kilo))",
+      "head": "NO. The flowers that fade quickly might not be roses, so the premises "
+    },
+    {
+      "name": "reason-batball",
+      "ok": true,
+      "s": 8.27,
+      "mech": "consensus-2of3 (4/4 lanes agreed on \"num:0.05\" (winner: kilo))",
+      "head": "0.05"
+    },
+    {
+      "name": "reason-order",
+      "ok": true,
+      "s": 1.83,
+      "mech": "(none)",
+      "head": "Mark"
+    },
+    {
+      "name": "math-average",
+      "ok": true,
+      "s": 2.07,
+      "mech": "consensus-2of3 (4/4 lanes agreed on \"num:134\" (winner: kilo))",
+      "head": "134"
+    },
+    {
+      "name": "code-reversed-sort",
+      "ok": true,
+      "s": 2.48,
+      "mech": "(none)",
+      "head": "```python\ndef sort_asc(xs):\n    return sorted(xs)\n```"
+    },
+    {
+      "name": "instr-exact-word",
+      "ok": true,
+      "s": 0.43,
+      "mech": "(none)",
+      "head": "pineapple [c17976252997]"
+    },
+    {
+      "name": "instr-json-strict",
+      "ok": true,
+      "s": 0.42,
+      "mech": "(none)",
+      "head": "```json\n{\"a\": 5, \"b\": \"Paris\"}\n```"
+    },
+    {
+      "name": "know-trap-capital",
+      "ok": true,
+      "s": 0.36,
+      "mech": "(none)",
+      "head": "Canberra"
+    }
+  ],
+  "passed": 9,
+  "total": 10,
+  "by_mechanism": {
+    "xv-fixed": 1,
+    "(none)": 6,
+    "consensus-2of3": 3
+  }
+}

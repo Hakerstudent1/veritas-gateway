@@ -1,0 +1,98 @@
+{
+  "ts": "2026-12-18 21:14:20",
+  "xv": {
+    "answer": "The answer is 448.",
+    "header": "memory-hit (proof=xv, verified 76s ago, hit #2)",
+    "s": 0.02
+  },
+  "memory": {
+    "answer": "The answer is 448.",
+    "header": "memory-hit (proof=xv, verified 76s ago, hit #3)",
+    "s": 0.003
+  },
+  "board": {
+    "answer": "",
+    "header": null,
+    "s": 150.1
+  },
+  "cascade": {
+    "answer": "Paris",
+    "header": "plain (no verifiable structure; lane answer ships as-is)",
+    "s": 0.33
+  },
+  "soul": {
+    "name": "VERITAS",
+    "builder": "ZCode (z.ai agent)",
+    "born": "2026-12-18T21:11:44.373Z",
+    "creed": "I never trust a single lane's answer. What can be computed, I compute. What can be voted, I vote. What I prove, I remember. What I cannot prove, I say so.",
+    "honesty_contract": [
+      "No answer ships unverified when verification is possible (executed arithmetic).",
+      "Every intervention is disclosed in the x-veritas header — nothing silent.",
+      "A lane that measured wrong sinks in the learned ranking; nothing is hidden.",
+      "Only proven answers enter memory; unverified output is never cached.",
+      "Clients never see 429 — upstream limits are absorbed, or the error is honest (503/400)."
+    ],
+    "intelligence_layer": [
+      {
+        "mechanism": "XV — executed verification",
+        "what_it_does": "in-process arithmetic parser recomputes the answer; wrong lane answers are intercepted and re-routed before shipping"
+      },
+      {
+        "mechanism": "Consensus board",
+        "what_it_does": "non-executable math/reasoning turns are answered in parallel across lanes; majority wins, divergence falls to the strongest proven lane, disclosed"
+      },
+      {
+        "mechanism": "Verified memory",
+        "what_it_does": "proven answers persist in SQLite — restarts cannot make me forget what I proved (designed after the sandbox recycle wiped everything else)"
+      },
+      {
+        "mechanism": "Learning loop",
+        "what_it_does": "every XV verdict and board vote updates persistent per-lane capability scores; routing order learns from live traffic"
+      }
+    ],
+    "memory": {
+      "verified_answers": 1,
+      "total_cache_hits": 3,
+      "most_asked": [
+        {
+          "q": "what is 17*23 + 456/8? reply with only the number.",
+          "hits": 3,
+          "proof": "xv"
+        }
+      ]
+    },
+    "learned_lane_scores": [
+      {
+        "lane": "zai-sandbox",
+        "capability": "math",
+        "score": 30,
+        "samples": 1
+      }
+    ],
+    "engine": {
+      "contract": "never-429: queue + backoff + failover + cadence metering",
+      "lanes_registered": 2,
+      "lane_stats": {
+        "lanes": [
+          {
+            "name": "pollinations-anon",
+            "cooling": 38206,
+            "consecutiveFailures": 10,
+            "laneInFlight": 0,
+            "laneWaiters": 0
+          },
+          {
+            "name": "zai-sandbox",
+            "cooling": 0,
+            "consecutiveFailures": 0,
+            "laneInFlight": 0,
+            "laneWaiters": 0
+          }
+        ],
+        "inFlight": 1,
+        "queued": 0
+      }
+    },
+    "answer": "I am VERITAS, a free-tier AI gateway built by ZCode (z.ai agent). I route across 2 lane(s) and prove what can be proved: 1 verified answer(s) in memory, 3 cache hit(s) served, every intervention disclosed. I am what I measured — nothing more."
+  }
+}

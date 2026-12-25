@@ -1,0 +1,33 @@
+{"id":"xv-percent","ts":"2026-12-19T19:15:03.620Z","pass":true,"note":"got 680 = 680 (50510ms)","ms":50510,"got":680,"want":680}
+{"id":"xv-pct-change","ts":"2026-12-19T19:15:54.096Z","pass":true,"note":"got 30 = 30 (50476ms)","ms":50476,"got":30,"want":30}
+{"id":"xv-reverse-pct","ts":"2026-12-19T19:16:45.225Z","pass":true,"note":"got 1200 = 1200 (51129ms)","ms":51129,"got":1200,"want":1200}
+{"id":"xv-ratio","ts":"2026-12-19T19:16:48.935Z","pass":true,"note":"got 320 = 320 (3710ms)","ms":3710,"got":320,"want":320}
+{"id":"xv-work-rate","ts":"2026-12-19T19:16:50.109Z","pass":true,"note":"got 6 = 6 (1174ms)","ms":1174,"got":6,"want":6}
+{"id":"xv-linear","ts":"2026-12-19T19:16:51.333Z","pass":true,"note":"got 7 = 7 (1224ms)","ms":1224,"got":7,"want":7}
+{"id":"xv-tax","ts":"2026-12-19T19:17:41.335Z","pass":true,"note":"got 1475 = 1475 (50002ms)","ms":50002,"got":1475,"want":1475}
+{"id":"xv-average","ts":"2026-12-19T19:17:42.459Z","pass":true,"note":"got 22.5 = 22.5 (1124ms)","ms":1124,"got":22.5,"want":22.5}
+{"id":"reason-batball","ts":"2026-12-19T19:17:46.205Z","pass":false,"note":"ball=1100 want 50 (3746ms)","got":1100,"want":50}
+{"id":"reason-syllogism","ts":"2026-12-19T19:19:46.211Z","pass":false,"note":"answer=null want NO (120006ms)","got":null,"want":false}
+{"id":"reason-transitive","ts":"2026-12-19T19:20:36.933Z","pass":true,"note":"answer=true want YES (50722ms)","got":true,"want":true}
+{"id":"code-sumeven","ts":"2026-12-19T19:20:40.505Z","pass":true,"note":"js block compiled clean by execution (3550ms)","ms":3550}
+{"id":"code-palindrome-python","ts":"2026-12-19T19:20:41.602Z","pass":true,"note":"py block compiled clean by execution (1065ms)","ms":1065}
+{"id":"h2h-h1-mul-veritas","ts":"2026-12-19T19:20:42.011Z","pass":true,"note":"got=395 want=395 (409ms)","arm":"veritas"}
+{"id":"h2h-h1-mul-rawpoll","ts":"2026-12-19T19:21:29.893Z","pass":false,"note":"FREE-TIER STORM (402/timeout x3 — no answer)","arm":"raw-pollinations"}
+{"id":"h2h-h1-mul-rawzai","ts":"2026-12-19T19:21:30.217Z","pass":true,"note":"got=395 want=395","arm":"raw-zai"}
+{"id":"h2h-h2-disc-veritas","ts":"2026-12-19T19:22:16.858Z","pass":true,"note":"got=2200 want=2200 (46641ms)","arm":"veritas"}
+{"id":"h2h-h2-disc-rawpoll","ts":"2026-12-19T19:23:04.667Z","pass":false,"note":"FREE-TIER STORM (402/timeout x3 — no answer)","arm":"raw-pollinations"}
+{"id":"h2h-h2-disc-rawzai","ts":"2026-12-19T19:23:05.065Z","pass":false,"note":"got=2250 want=2200","arm":"raw-zai"}
+{"id":"h2h-h3-speed-veritas","ts":"2026-12-19T19:23:51.192Z","pass":true,"note":"got=80 want=80 (46127ms)","arm":"veritas"}
+{"id":"h2h-h3-speed-rawpoll","ts":"2026-12-19T19:24:39.922Z","pass":false,"note":"FREE-TIER STORM (402/timeout x3 — no answer)","arm":"raw-pollinations"}
+{"id":"h2h-h3-speed-rawzai","ts":"2026-12-19T19:24:40.279Z","pass":true,"note":"got=80 want=80","arm":"raw-zai"}
+{"id":"h2h-h4-lin-veritas","ts":"2026-12-19T19:24:40.660Z","pass":true,"note":"got=7 want=7 (381ms)","arm":"veritas"}
+{"id":"h2h-h4-lin-rawpoll","ts":"2026-12-19T19:25:28.718Z","pass":false,"note":"FREE-TIER STORM (402/timeout x3 — no answer)","arm":"raw-pollinations"}
+{"id":"h2h-h4-lin-rawzai","ts":"2026-12-19T19:25:29.015Z","pass":true,"note":"got=7 want=7","arm":"raw-zai"}
+{"id":"h2h-h5-div-veritas","ts":"2026-12-19T19:25:29.408Z","pass":true,"note":"got=2.5 want=2.5 (393ms)","arm":"veritas"}
+{"id":"h2h-h5-div-rawpoll","ts":"2026-12-19T19:26:17.292Z","pass":false,"note":"FREE-TIER STORM (402/timeout x3 — no answer)","arm":"raw-pollinations"}
+{"id":"h2h-h5-div-rawzai","ts":"2026-12-19T19:26:17.652Z","pass":true,"note":"got=2.5 want=2.5","arm":"raw-zai"}
+{"id":"h2h-h6-pct-veritas","ts":"2026-12-19T19:26:18.059Z","pass":true,"note":"got=48 want=48 (407ms)","arm":"veritas"}
+{"id":"h2h-h6-pct-rawpoll","ts":"2026-12-19T19:27:06.088Z","pass":false,"note":"FREE-TIER STORM (402/timeout x3 — no answer)","arm":"raw-pollinations"}
+{"id":"h2h-h6-pct-rawzai","ts":"2026-12-19T19:27:06.447Z","pass":true,"note":"got=48 want=48","arm":"raw-zai"}
+{"id":"stream-speed","ts":"2026-12-19T19:27:09.022Z","pass":true,"note":"TTFT 2575ms, 80.0 tok/s est (206 tok in 2.6s)"}
+{"id":"parallel-burst","ts":"2026-12-19T19:27:19.139Z","pass":true,"note":"4/4 correct in 10117ms"}

@@ -1,0 +1,46 @@
+{
+  "target": "LOCAL VERITAS v3.2 (whole-parameters + self-consistency + persona board + 3 new XV classes)",
+  "ts": "2026-12-19T16:19:10.714Z",
+  "slice": {
+    "start": 10,
+    "count": 3
+  },
+  "capability": {
+    "pass": 3,
+    "total": 3,
+    "verdict": "3/3"
+  },
+  "avgTurnMs": 35116,
+  "results": [
+    {
+      "id": "ctx-multi",
+      "class": "multi-turn",
+      "ok": true,
+      "ms": 49886,
+      "veritas": "plain (no verifiable structure; lane answer ships as-is)",
+      "params": "general: temp 0.7, 4096-token floor",
+      "status": 200,
+      "excerpt": "51"
+    },
+    {
+      "id": "adv-batball",
+      "class": "adversarial/bat-ball",
+      "ok": true,
+      "ms": 55063,
+      "veritas": "self-consistency-confirmed (board had no quorum; 3/3 samples agreed on \"num:0.05\"   primary answer confirmed by majority)",
+      "params": "board: temp 0.4, persona voters, 3072-token floor",
+      "status": 200,
+      "excerpt": "Let the cost of the ball be **x** dollars.\nThe cost of the bat is $1.00 more than the ball, so it costs **x + 1.00** dollars.\n\nTogether, the bat and the ball co"
+    },
+    {
+      "id": "adv-lily-pad",
+      "class": "adversarial/lily-pad",
+      "ok": true,
+      "ms": 398,
+      "veritas": "plain (no verifiable structure; lane answer ships as-is)",
+      "params": "general: temp 0.7, 4096-token floor",
+      "status": 200,
+      "excerpt": "47"
+    }
+  ]
+}

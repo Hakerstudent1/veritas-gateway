@@ -1,0 +1,162 @@
+{
+  "target": "cloud",
+  "base": "https://astra-gateway-4sbf.zai-ai.site/api/v1",
+  "ts": "2026-12-18 18:23:07",
+  "passed": 19,
+  "total": 19,
+  "sum_latency_s": 162.9,
+  "results": [
+    {
+      "test": "math-arith",
+      "category": "math",
+      "ok": true,
+      "s": 13.71,
+      "served": "auto",
+      "detail": "got 448.0 expect 448"
+    },
+    {
+      "test": "math-word",
+      "category": "math",
+      "ok": true,
+      "s": 19.69,
+      "served": "auto",
+      "detail": "got 134.0 expect 134"
+    },
+    {
+      "test": "math-percent",
+      "category": "math",
+      "ok": true,
+      "s": 0.99,
+      "served": "auto",
+      "detail": "got 74.8 expect 74.8 (80*0.85*1.10)"
+    },
+    {
+      "test": "math-series",
+      "category": "math",
+      "ok": true,
+      "s": 1.17,
+      "served": "auto",
+      "detail": "got 55.0 expect 55"
+    },
+    {
+      "test": "reason-batball",
+      "category": "reasoning",
+      "ok": true,
+      "s": 4.73,
+      "served": "auto",
+      "detail": "got 0.05 expect 0.05"
+    },
+    {
+      "test": "reason-logic",
+      "category": "reasoning",
+      "ok": true,
+      "s": 5.3,
+      "served": "auto",
+      "detail": "head='NO, because the flowers that f' (correct: NO — undistributed middle)"
+    },
+    {
+      "test": "reason-order",
+      "category": "reasoning",
+      "ok": true,
+      "s": 17.21,
+      "served": "auto",
+      "detail": "head='Joe' expect Joe"
+    },
+    {
+      "test": "code-roman-exec",
+      "category": "code-exec",
+      "ok": true,
+      "s": 3.93,
+      "served": "auto",
+      "detail": "exec ok: [\"I\", \"IV\", \"IX\", \"XIV\", \"XL\", \"XC\", \"CD"
+    },
+    {
+      "test": "code-primes-exec",
+      "category": "code-exec",
+      "ok": true,
+      "s": 2.27,
+      "served": "auto",
+      "detail": "exec: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29]"
+    },
+    {
+      "test": "code-parse-exec",
+      "category": "code-exec",
+      "ok": true,
+      "s": 1.88,
+      "served": "auto",
+      "detail": "exec: {\"a\": 1, \"b\": 2, \"c\": 3}"
+    },
+    {
+      "test": "code-bugfix-exec",
+      "category": "code-exec",
+      "ok": true,
+      "s": 9.14,
+      "served": "auto",
+      "detail": "exec: OK"
+    },
+    {
+      "test": "instr-word",
+      "category": "instruction",
+      "ok": true,
+      "s": 15.01,
+      "served": "auto",
+      "detail": "head='pineapple'"
+    },
+    {
+      "test": "instr-json",
+      "category": "instruction",
+      "ok": true,
+      "s": 11.28,
+      "served": "auto",
+      "detail": "parsed {'a': 5, 'b': 'Paris'}"
+    },
+    {
+      "test": "instr-count",
+      "category": "instruction",
+      "ok": true,
+      "s": 20.72,
+      "served": "auto",
+      "detail": "got 8.0 expect 8"
+    },
+    {
+      "test": "know-capital",
+      "category": "knowledge",
+      "ok": true,
+      "s": 12.29,
+      "served": "auto",
+      "detail": "head='Canberra'"
+    },
+    {
+      "test": "know-science",
+      "category": "knowledge",
+      "ok": true,
+      "s": 15.29,
+      "served": "auto",
+      "detail": "head='Au'"
+    },
+    {
+      "test": "long-needle",
+      "category": "long-context",
+      "ok": true,
+      "s": 3.94,
+      "served": "auto",
+      "detail": "head='ZEBRA-7741'"
+    },
+    {
+      "test": "tool-call",
+      "category": "tools",
+      "ok": true,
+      "s": 0.72,
+      "served": "auto",
+      "detail": "tool=True"
+    },
+    {
+      "test": "stream-ttft",
+      "category": "streaming",
+      "ok": true,
+      "s": 3.63,
+      "served": "auto",
+      "detail": "ttft=3.63s chunks=4"
+    }
+  ]
+}

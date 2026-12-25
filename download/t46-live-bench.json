@@ -1,0 +1,138 @@
+{
+  "auto_identity": [
+    {
+      "text": "I’m a large language model created by Mistral AI.",
+      "s": 21.26,
+      "served": "auto",
+      "usage": {
+        "prompt_tokens": 16,
+        "completion_tokens": 13,
+        "total_tokens": 29
+      },
+      "http": 200
+    },
+    {
+      "text": "I'm a model from Mistral AI.",
+      "s": 20.72,
+      "served": "auto",
+      "usage": {
+        "prompt_tokens": 16,
+        "completion_tokens": 10,
+        "total_tokens": 26
+      },
+      "http": 200
+    },
+    {
+      "text": "I'm a model from Mistral AI.",
+      "s": 20.69,
+      "served": "auto",
+      "usage": {
+        "prompt_tokens": 16,
+        "completion_tokens": 10,
+        "total_tokens": 26
+      },
+      "http": 200
+    }
+  ],
+  "stream": {
+    "auto": {
+      "ttft_s": 71.08,
+      "total_s": 72.37,
+      "chunks": 126,
+      "text_chars": 88
+    },
+    "gpt-6.3-astra": {
+      "ttft_s": 5.79,
+      "total_s": 6.3,
+      "chunks": 55,
+      "text_chars": 88
+    }
+  },
+  "tools": {
+    "http": 200,
+    "s": 4.12,
+    "tool_calls": [
+      {
+        "function": {
+          "arguments": "{\"city\":\"Tokyo\"}",
+          "name": "get_weather"
+        },
+        "id": "call_-6978676064717365504",
+        "index": 0,
+        "type": "function"
+      }
+    ],
+    "served": "auto"
+  },
+  "math": [
+    {
+      "q": "What is 17*23 + 456/8? Reply with ONLY the final n",
+      "expect": 448.0,
+      "got": 1005.0,
+      "ok": false,
+      "s": 21.17
+    },
+    {
+      "q": "A train travels 347 km in 2.5 h, then 189 km in 1.",
+      "expect": 134.0,
+      "got": null,
+      "ok": false,
+      "s": 21.6
+    }
+  ],
+  "code": {
+    "served": "auto",
+    "s": 23.02,
+    "extracted": true,
+    "tests_passed": 9,
+    "tests_total": 9
+  },
+  "needle": {
+    "found": true,
+    "s": 26.11,
+    "served": "auto",
+    "prompt_chars": 228082,
+    "answer": "ZEBRA-7741"
+  },
+  "vision": {
+    "http": 400,
+    "s": 0.21,
+    "error": "{'error': '{\"error\":{\"message\":\"The vision model requires inline base64 images and the image URL could not be fetched. Send image_url as a data URI (data:image/...;base64,...) or use a reachable image"
+  },
+  "research": {
+    "s": 24.94,
+    "served": "research",
+    "text_head": "Based on the search results, here are the key announcements from OpenAI in the last week of news:\n\n*   **GPT-5.6 Model Family Launch:** OpenAI announced the GPT-5.6 family of models, which includes a flagship model called \"Sol\" designed for complex r"
+  },
+  "agents": {
+    "http": 200,
+    "total_s": 53.67,
+    "plan_subtasks": [
+      "Identify and document 2 concrete strengths of Python for building a high-throughput API gateway",
+      "Identify and document 2 concrete strengths of Rust for building a high-throughput API gateway",
+      "Identify and document 2 concrete strengths of Go for building a high-throughput API gateway"
+    ],
+    "subagents": [
+      {
+        "provider": "zai",
+        "servedModel": "zai/glm-4-plus",
+        "ms": 47172,
+        "ok": true
+      },
+      {
+        "provider": "zai",
+        "servedModel": "zai/glm-4-plus",
+        "ms": 2203,
+        "ok": true
+      },
+      {
+        "provider": "ovh-kepler",
+        "servedModel": "Qwen3.5-397B-A17B",
+        "ms": 22981,
+        "ok": true
+      }
+    ],
+    "synthesis_chars": 2751,
+    "synthesis_head": "# Python vs Rust vs Go for High-Throughput API Gateway\n\n## Python\n1. **Rich ecosystem of async frameworks**: Python offers asyncio and frameworks like FastAPI, Quart, and Starlette that enable high-pe"
+  }
+}

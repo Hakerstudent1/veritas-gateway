@@ -1,0 +1,162 @@
+{
+  "target": "local",
+  "base": "http://localhost:3000/api/v1",
+  "ts": "2026-12-18 18:36:09",
+  "passed": 19,
+  "total": 19,
+  "sum_latency_s": 61.1,
+  "results": [
+    {
+      "test": "math-arith",
+      "category": "math",
+      "ok": true,
+      "s": 2.38,
+      "served": "auto",
+      "detail": "got 448.0 expect 448"
+    },
+    {
+      "test": "math-word",
+      "category": "math",
+      "ok": true,
+      "s": 1.89,
+      "served": "auto",
+      "detail": "got 134.0 expect 134"
+    },
+    {
+      "test": "math-percent",
+      "category": "math",
+      "ok": true,
+      "s": 10.71,
+      "served": "auto",
+      "detail": "got 74.8 expect 74.8 (80*0.85*1.10)"
+    },
+    {
+      "test": "math-series",
+      "category": "math",
+      "ok": true,
+      "s": 6.77,
+      "served": "auto",
+      "detail": "got 55.0 expect 55"
+    },
+    {
+      "test": "reason-batball",
+      "category": "reasoning",
+      "ok": true,
+      "s": 2.34,
+      "served": "auto",
+      "detail": "got 0.05 expect 0.05"
+    },
+    {
+      "test": "reason-logic",
+      "category": "reasoning",
+      "ok": true,
+      "s": 1.85,
+      "served": "auto",
+      "detail": "head='NO. The flowers that fade quic' (correct: NO — undistributed middle)"
+    },
+    {
+      "test": "reason-order",
+      "category": "reasoning",
+      "ok": true,
+      "s": 3.75,
+      "served": "auto",
+      "detail": "head='Joe' expect Joe"
+    },
+    {
+      "test": "code-roman-exec",
+      "category": "code-exec",
+      "ok": true,
+      "s": 1.69,
+      "served": "auto",
+      "detail": "exec ok: [\"I\", \"IV\", \"IX\", \"XIV\", \"XL\", \"XC\", \"CD"
+    },
+    {
+      "test": "code-primes-exec",
+      "category": "code-exec",
+      "ok": true,
+      "s": 4.04,
+      "served": "auto",
+      "detail": "exec: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29]"
+    },
+    {
+      "test": "code-parse-exec",
+      "category": "code-exec",
+      "ok": true,
+      "s": 3.07,
+      "served": "auto",
+      "detail": "exec: {\"a\": 1, \"b\": 2, \"c\": 3}"
+    },
+    {
+      "test": "code-bugfix-exec",
+      "category": "code-exec",
+      "ok": true,
+      "s": 1.14,
+      "served": "auto",
+      "detail": "exec: OK"
+    },
+    {
+      "test": "instr-word",
+      "category": "instruction",
+      "ok": true,
+      "s": 0.4,
+      "served": "auto",
+      "detail": "head='pineapple'"
+    },
+    {
+      "test": "instr-json",
+      "category": "instruction",
+      "ok": true,
+      "s": 7.73,
+      "served": "auto",
+      "detail": "parsed {'a': 5, 'b': 'Paris'}"
+    },
+    {
+      "test": "instr-count",
+      "category": "instruction",
+      "ok": true,
+      "s": 0.33,
+      "served": "auto",
+      "detail": "got 8.0 expect 8"
+    },
+    {
+      "test": "know-capital",
+      "category": "knowledge",
+      "ok": true,
+      "s": 0.32,
+      "served": "auto",
+      "detail": "head='Canberra'"
+    },
+    {
+      "test": "know-science",
+      "category": "knowledge",
+      "ok": true,
+      "s": 0.28,
+      "served": "auto",
+      "detail": "head='Au'"
+    },
+    {
+      "test": "long-needle",
+      "category": "long-context",
+      "ok": true,
+      "s": 2.58,
+      "served": "auto",
+      "detail": "head='ZEBRA-7741'"
+    },
+    {
+      "test": "tool-call",
+      "category": "tools",
+      "ok": true,
+      "s": 1.28,
+      "served": "auto",
+      "detail": "tool=True"
+    },
+    {
+      "test": "stream-ttft",
+      "category": "streaming",
+      "ok": true,
+      "s": 8.54,
+      "served": "auto",
+      "detail": "ttft=8.54s chunks=35"
+    }
+  ]
+}

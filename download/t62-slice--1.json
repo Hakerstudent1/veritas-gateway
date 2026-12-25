@@ -1,0 +1,15 @@
+{
+  "target": "LOCAL VERITAS v3.2 (whole-parameters + self-consistency + persona board + 3 new XV classes)",
+  "ts": "2026-12-19T16:23:00.208Z",
+  "slice": {
+    "start": -1,
+    "count": 0
+  },
+  "capability": {
+    "pass": 0,
+    "total": 0,
+    "verdict": "0/0"
+  },
+  "avgTurnMs": 0,
+  "results": []
+}

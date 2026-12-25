@@ -1,0 +1,51 @@
+{
+  "$schema": "https://opencode.ai/config/v1.json",
+  "_readme": [
+    "OpenCode config for the never-429 gateway (ai-gateway v3).",
+    "",
+    "QUICK START:",
+    "1) Start the gateway:  cd ai-gateway && npm install && npm start",
+    "2) Open http://127.0.0.1:3000/  → Sign up → copy your sk-agw-… key (shown once).",
+    "   (Or keep using the operator sk-play-… key.)",
+    "3) Paste your key into options.apiKey below and save as 'opencode.json'",
+    "   in your project root or ~/.config/opencode/opencode.json.",
+    "",
+    "WHAT'S NEW IN v3:",
+    "- Login/signup with per-user API keys (scrypt-hashed passwords, hashed keys).",
+    "- Dashboard at the gateway root: key manager + live lane health.",
+    "- Paste any free upstream key (Groq gsk_…, GitHub ghp_…/github_pat_…,",
+    "  Gemini AIza…, OpenRouter sk-or-v1-…, Pollinations token) and it",
+    "  auto-becomes a lane — live-probed first so dead keys never poison the chain.",
+    "",
+    "NEVER-429 CONTRACT: a client only ever sees 200 (success), 400 (upstream",
+    "genuinely rejected the request after retries), or 503+Retry-After (every",
+    "lane saturated past the patience budget). Never 429, never 402 — the",
+    "engine queues, backs off, parks on the upstream's own retry window, and",
+    "fails over across lanes. Optional header: x-patience-ms: 60000 to raise",
+    "how long a request may be parked (0 = fail fast).",
+    "",
+    "HONEST LIMITS: absolute 'no limits' is not physically possible on free",
+    "tiers — what this gateway guarantees is NO RATE-LIMIT ERRORS AT YOUR",
+    "CLIENT. Throughput still equals the sum of what your lanes allow. The",
+    "default anonymous lane is thin (~1 reply/45s). Adding free keys",
+    "(Groq is the most generous free tier) multiplies real throughput; the",
+    "engine spreads load and fails over automatically."
+  ],
+  "provider": {
+    "astra-gateway": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Astra Gateway (never-429)",
+      "options": {
+        "baseURL": "http://127.0.0.1:3000/api/v1",
+        "apiKey": "PASTE-YOUR-sk-agw-KEY-HERE"
+      },
+      "models": {
+        "gpt-6.3-astra": { "name": "GPT-6.3 Astra (flagship)" },
+        "gpt-5.6-luna": { "name": "GPT-5.6 Luna (fast)" },
+        "claude-opus-5.5": { "name": "Claude Opus 5.5" },
+        "gemini-4-argon": { "name": "Gemini 4 Argon" },
+        "deepseek-v4-pro": { "name": "DeepSeek V4 Pro" }
+      }
+    }
+  }
+}

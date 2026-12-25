@@ -1,0 +1,36 @@
+{
+  "target": "local",
+  "base": "http://localhost:3000/api/v1",
+  "passed": 3,
+  "total": 3,
+  "sum_gen_s": 17.5,
+  "results": [
+    {
+      "name": "todo-cli",
+      "ok": true,
+      "s": 5.39,
+      "served": "auto",
+      "reason": "exit=0 stdout='P1-OK 36' stderr=''",
+      "code_chars": 2641,
+      "wall_s": 20.0
+    },
+    {
+      "name": "http-api",
+      "ok": true,
+      "s": 2.5,
+      "served": "auto",
+      "reason": "exit=0 stdout='P2-OK 46677' stderr=''",
+      "code_chars": 1661,
+      "wall_s": 2.6
+    },
+    {
+      "name": "json-tool",
+      "ok": true,
+      "s": 9.65,
+      "served": "auto",
+      "reason": "exit=0 stdout=\"P3-OK validate-out INVALID\\n  - Missing required key: 'versi\" stderr=''",
+      "code_chars": 5404,
+      "wall_s": 9.7
+    }
+  ]
+}

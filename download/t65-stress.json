@@ -1,0 +1,44 @@
+[
+  {
+    "id": "s1",
+    "pass": true,
+    "got": "226",
+    "ms": 4851,
+    "header": "xv-pass (21 * 11 - 5=226, verified by execution)"
+  },
+  {
+    "id": "s2",
+    "pass": true,
+    "got": "303",
+    "ms": 25,
+    "header": "memory-hit (proof=xv, verified 247s ago, hit #1)"
+  },
+  {
+    "id": "s3",
+    "pass": true,
+    "got": "380",
+    "ms": 2762,
+    "header": "xv-pass (35 * 11 - 5=380, verified by execution)"
+  },
+  {
+    "id": "s4",
+    "pass": true,
+    "got": "457",
+    "ms": 3248,
+    "header": "xv-pass (42 * 11 - 5=457, verified by execution)"
+  },
+  {
+    "id": "s5",
+    "pass": true,
+    "got": "534",
+    "ms": 3777,
+    "header": "xv-pass (49 * 11 - 5=534, verified by execution)"
+  },
+  {
+    "id": "s6",
+    "pass": true,
+    "got": "611",
+    "ms": 4225,
+    "header": "xv-pass (56 * 11 - 5=611, verified by execution)"
+  }
+]

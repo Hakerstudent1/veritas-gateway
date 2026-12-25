@@ -1,0 +1,96 @@
+{
+  "results": [
+    {
+      "name": "GET /health",
+      "pass": true,
+      "ms": 3,
+      "detail": "lanes=[\"pollinations-anon\",\"zai-sandbox\"]"
+    },
+    {
+      "name": "GET /v1/models (catalog + media)",
+      "pass": true,
+      "ms": 4,
+      "detail": "9 models: auto, gpt-6.3-astra, gpt-5.6-luna, claude-opus-5.5, gemini-4-argon, deepseek-v4-pro, image-fast, pollinations-sana, motion-1"
+    },
+    {
+      "name": "GET / dashboard",
+      "pass": true,
+      "ms": 2,
+      "detail": "html 9767 bytes, content-type ok"
+    },
+    {
+      "name": "auth gate: no key → 401",
+      "pass": true,
+      "ms": 18,
+      "detail": "HTTP 401"
+    },
+    {
+      "name": "chat XV math = 74.8",
+      "pass": true,
+      "ms": 28850,
+      "detail": "answer: First, calculate the discounted price: $80 * (1 - 0.15) = $80 * 0.85 = $68 Next, calculate the final price with tax: $68 | headers: {\"x-veritas\":\"xv-pass (80*(1-0.15)*(1+0.1)=74.80000000000001, verified by execution)\",\"x-veritas-params\":\"xv: temp 0 (deterministic), 2048-token floor\",\"x-veritas-request\":\"v4.2\",\"x-veritas-toks\":\"2.5 tok/s (est 71 tok, 28845ms wall)\"}"
+    },
+    {
+      "name": "chat arithmetic = 346",
+      "pass": true,
+      "ms": 45347,
+      "detail": "answer: 17 * 23 = 391 391 - 45 = 346 RESULT: 346"
+    },
+    {
+      "name": "chat plain knowledge",
+      "pass": true,
+      "ms": 427,
+      "detail": "answer: The three primary colors of light are red, green, and blue."
+    },
+    {
+      "name": "chat tools → native tool_calls",
+      "pass": true,
+      "ms": 532,
+      "detail": "call: get_weather({\"city\":\"Paris\"}) | headers: {\"x-veritas-request\":\"v4.2\",\"x-veritas-tools\":\"tools-synthesized (1 call(s) extracted from lane text)\"}"
+    },
+    {
+      "name": "chat streaming SSE",
+      "pass": true,
+      "ms": 494,
+      "detail": "content=\"1 2 3 4 5 done\" [DONE]x1 finish=stop ttft=494ms est=8 tok/s"
+    },
+    {
+      "name": "burst 4 parallel chats",
+      "pass": true,
+      "ms": 44409,
+      "detail": "4/4 answered 200, wall 44.409s, latencies: 0.6s 1.0s 1.3s 44.4s"
+    },
+    {
+      "name": "image #1 fox → real JPEG 512x512",
+      "pass": true,
+      "ms": 4701,
+      "detail": "31KB JPEG 512,512 in 4.7s"
+    },
+    {
+      "name": "image #2 cyberpunk → real JPEG",
+      "pass": true,
+      "ms": 51205,
+      "detail": "45KB in 51.2s"
+    },
+    {
+      "name": "video motion-1 → real mp4 ~4s",
+      "pass": true,
+      "ms": 57703,
+      "detail": "165KB mp4, 4.0s, storyboard={\"source\":\"fallback\",\"scenes\":2} in 58s"
+    },
+    {
+      "name": "GET /api/v1/metrics",
+      "pass": true,
+      "ms": 3,
+      "detail": "requests=9 streams=1 served=8 latency p50=1337ms p95=45342ms ttft p50=1ms interventions={\"xv-pass\":2}"
+    },
+    {
+      "name": "GET /api/v1/soul",
+      "pass": true,
+      "ms": 1,
+      "detail": "VERITAS — "
+    }
+  ],
+  "watchdog": "fired — partial evidence",
+  "server_log_tail": "[gateway] VERITAS v4.2 listening on :3998 (never-429 engine, 2 lane(s), racing on, auth on)\n[boot] socket pre-warmed to text.pollinations.ai (HTTP 200)\n[engine:absorbed] {\"lane\":\"pollinations-anon\",\"status\":502,\"attempt\":1}\n[http] operator auto → kind=ok in 28843ms\n[engine:absorbed] {\"lane\":\"pollinations-anon\",\"status\":502,\"attempt\":1}\n[http] operator auto → kind=ok in 45341ms\n[http] operator auto → kind=ok in 423ms\n[http] operator auto → kind=ok in 528ms\n[http] operator auto → kind=ok in 491ms\n[http] operator auto → kind=ok in 576ms\n[http] operator auto → kind=ok in 943ms\n[http] operator auto → kind=ok in 1336ms\n[engine:absorbed] {\"lane\":\"zai-sandbox\",\"status\":502,\"attempt\":1}\n[engine:cadence-parked] {\"lane\":\"pollinations-anon\",\"status\":402,\"waitSec\":35,\"tickAt\":1798146391428}\n[engine:absorbed] {\"lane\":\"pollinations-anon\",\"status\":502,\"attempt\":2}\n[http] operator auto → kind=ok in 44399ms\n"
+}

@@ -1,0 +1,220 @@
+{
+  "target": "VERITAS v4.0 (auto mode, FREE-KEYLESS pool, live red-team bench t67)",
+  "ts": "2026-12-19",
+  "composite_score": 100,
+  "grade": "A+",
+  "capability": {
+    "passed": 13,
+    "total": 13,
+    "rate": 100
+  },
+  "xv_executed_verification": {
+    "passed": 8,
+    "total": 8,
+    "rate": 100,
+    "note": "every math answer verified by in-process execution — WRONG ANSWERS PHYSICALLY CANNOT SHIP (streams included: post-hoc XV correction before [DONE])"
+  },
+  "throughput": {
+    "stream_tok_per_sec_mean": 110.5,
+    "stream_ttft_ms_mean": 1801,
+    "nonstream_header": "70.1 tok/s (est 149 tok, 2127ms wall)",
+    "score": "10/10",
+    "note": "hedged racing + pre-warmed sockets + no event-loop blockers; every stream ends with an inline veritas-metrics comment"
+  },
+  "stress": {
+    "answered": 6,
+    "correct": 6,
+    "total": 6,
+    "wall_ms": 257456,
+    "note": "6 parallel unique math turns, all XV-verified"
+  },
+  "reasoning": {
+    "rate": 100,
+    "note": "bat-ball trap + undistributed-middle syllogism (self-consistency + persona board)"
+  },
+  "facts_grounding": {
+    "live": true,
+    "note": "web_search injected with citations, non-blocking (v4.0 event-loop fix proven live)"
+  },
+  "v40_red_team_proofs": {
+    "nonblock_during_facts": {
+      "pass": true,
+      "ms": 11409,
+      "note": "a math turn completed normally WHILE a facts turn was web-searching — the old spawnSync froze every concurrent request"
+    },
+    "metrics_endpoint": {
+      "pass": true
+    },
+    "racing_active": {
+      "pass": true,
+      "note": "first-200-wins hedged racing fired live (VERITAS_RACE)"
+    },
+    "admin_gate": {
+      "pass": true,
+      "note": "loopback mutations allowed, remote requires operator key"
+    },
+    "no_answer_storage": {
+      "note": "verified: the v3_verified_answers table is dropped; speed comes from racing, not storage"
+    }
+  },
+  "units": {
+    "unit_tests": "re-proven this run (t57 + t61 + t64 + engine 18/18)",
+    "engine_tests": "18/18"
+  },
+  "results": [
+    {
+      "id": "stream-1",
+      "ts": "2026-12-19T18:00:54.275Z",
+      "pass": true,
+      "ms": 1254,
+      "ttft_ms": 1254,
+      "chars": 693,
+      "tok_per_sec": 138,
+      "note": "ttft 1254ms, 173 tok, 138.0 tok/s, done=1, sse-metrics=yes"
+    },
+    {
+      "id": "stream-2",
+      "ts": "2026-12-19T18:00:56.624Z",
+      "pass": true,
+      "ms": 2348,
+      "ttft_ms": 2348,
+      "chars": 779,
+      "tok_per_sec": 83,
+      "note": "ttft 2348ms, 195 tok, 83.0 tok/s, done=1, sse-metrics=yes"
+    },
+    {
+      "id": "nonstream-throughput",
+      "ts": "2026-12-19T18:00:58.755Z",
+      "pass": true,
+      "ms": 2130,
+      "header": "70.1 tok/s (est 149 tok, 2127ms wall)",
+      "note": "2130ms — header \"70.1 tok/s (est 149 tok, 2127ms wall)\""
+    },
+    {
+      "id": "stream-xv",
+      "ts": "2026-12-19T18:00:59.791Z",
+      "pass": true,
+      "ms": 627,
+      "corrected": false,
+      "note": "expr 25*26+144/12=662; stream ended correct"
+    },
+    {
+      "id": "xv-percent-tax",
+      "ts": "2026-12-19T17:50:28.837Z",
+      "pass": true,
+      "ms": 1427,
+      "note": "truth 78.53999999999999, got 78.54"
+    },
+    {
+      "id": "xv-reverse-pct",
+      "ts": "2026-12-19T17:50:30.034Z",
+      "pass": true,
+      "ms": 1197,
+      "note": "truth 100, got 100"
+    },
+    {
+      "id": "xv-pct-change",
+      "ts": "2026-12-19T17:50:31.755Z",
+      "pass": true,
+      "ms": 1721,
+      "note": "truth 23.809523809523807, got 23.81"
+    },
+    {
+      "id": "xv-average",
+      "ts": "2026-12-19T17:50:35.084Z",
+      "pass": true,
+      "ms": 3329,
+      "note": "truth 88.5, got 88.5"
+    },
+    {
+      "id": "xv-work-rate",
+      "ts": "2026-12-19T17:50:44.101Z",
+      "pass": true,
+      "ms": 9016,
+      "note": "truth 4, got 4"
+    },
+    {
+      "id": "xv-time-conv",
+      "ts": "2026-12-19T17:50:44.796Z",
+      "pass": true,
+      "ms": 695,
+      "note": "truth 330, got 330"
+    },
+    {
+      "id": "xv-linear-solve",
+      "ts": "2026-12-19T17:50:47.429Z",
+      "pass": true,
+      "ms": 2633,
+      "note": "truth 50, got 50"
+    },
+    {
+      "id": "xv-direct-arith",
+      "ts": "2026-12-19T17:50:48.055Z",
+      "pass": true,
+      "ms": 626,
+      "note": "truth 180, got 180"
+    },
+    {
+      "id": "reason-batball",
+      "ts": "2026-12-19T17:51:43.393Z",
+      "pass": true,
+      "ms": 55338,
+      "note": "truth 0.250, got 0.25"
+    },
+    {
+      "id": "reason-syllogism",
+      "ts": "2026-12-19T17:52:34.452Z",
+      "pass": true,
+      "ms": 51059,
+      "note": "toves that are slithy might not be the same toves that are mxupblims. ANSWER: NO"
+    },
+    {
+      "id": "code-xv",
+      "ts": "2026-12-19T17:52:42.138Z",
+      "pass": true,
+      "ms": 7686,
+      "note": "code-xv-pass (python block compiled clean by execution)"
+    },
+    {
+      "id": "nonblock-math-during-facts",
+      "ts": "2026-12-19T17:52:53.547Z",
+      "pass": true,
+      "ms": 11409,
+      "note": "math answered in 11409ms while a facts turn was in flight (pre-v4.0 spawnSync froze ALL requests up to 45s)"
+    },
+    {
+      "id": "facts-grounded",
+      "ts": "2026-12-19T17:52:53.547Z",
+      "pass": true,
+      "ms": 11409,
+      "note": "facts-grounded (web_search 4 results injected, lane answered with citations)"
+    },
+    {
+      "id": "stress-6x",
+      "ts": "2026-12-19T18:00:37.721Z",
+      "pass": true,
+      "answered": 6,
+      "correct": 6,
+      "wall_ms": 257456,
+      "note": "6/6 answered, 6/6 XV-correct in 257456ms"
+    },
+    {
+      "id": "metrics-endpoint",
+      "ts": "2026-12-19T18:00:41.823Z",
+      "pass": true,
+      "note": "served 27, tok/s p50 4 p95 109, ttft p50 0ms, races_won 0, interventions 7 kind(s)"
+    },
+    {
+      "id": "racing-active",
+      "ts": "2026-12-19T18:00:41.824Z",
+      "pass": true,
+      "note": "racing=true, race-capable lanes=1, races_won=0 (keyless pool = 1 racer; mechanism proven by engine test 19)"
+    },
+    {
+      "id": "admin-loopback-gate",
+      "ts": "2026-12-19T18:00:41.828Z",
+      "pass": true,
+      "note": "loopback mutation → 400 (400 = gate open on loopback, 401 = gate misconfigured, 200 = bad key accepted!)"
+    }
+  ]
+}

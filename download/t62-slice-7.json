@@ -1,0 +1,26 @@
+{
+  "target": "LOCAL VERITAS v3.2 (whole-parameters + self-consistency + persona board + 3 new XV classes)",
+  "ts": "2026-12-19T16:16:46.691Z",
+  "slice": {
+    "start": 7,
+    "count": 1
+  },
+  "capability": {
+    "pass": 1,
+    "total": 1,
+    "verdict": "1/1"
+  },
+  "avgTurnMs": 103246,
+  "results": [
+    {
+      "id": "reason-syllogism",
+      "class": "reasoning/undistributed-middle",
+      "ok": true,
+      "ms": 103246,
+      "veritas": "self-consistency (board had no quorum; 2/3 samples agreed on \"num:4\"   majority sample ships)",
+      "params": "board-binary: temp 0.3, ANSWER contract, self-consistency armed",
+      "status": 200,
+      "excerpt": "Let's break down the logic step by step:\n\n1.  **Premise 1:** All roses are flowers. This means the set of \"roses\" is entirely contained within the larger set of"
+    }
+  ]
+}

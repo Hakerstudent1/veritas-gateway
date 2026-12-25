@@ -1,0 +1,10 @@
+skills/
+node_modules/
+.env
+.env.*
+!.env.example
+audit-key.txt
+db/
+tool-results/
+*.log
+download/t6*-progress.jsonl

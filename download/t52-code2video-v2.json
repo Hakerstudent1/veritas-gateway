@@ -1,0 +1,67 @@
+{
+  "ok": true,
+  "difficulty": "sorting",
+  "stages": [
+    {
+      "stage": "code-task",
+      "ok": true,
+      "ms": 28942,
+      "note": "zai/zai/glm-4-plus"
+    },
+    {
+      "stage": "code-executed",
+      "ok": true,
+      "ms": 0,
+      "note": "python3 output [1, 3, 4, 7] (exact match)"
+    },
+    {
+      "stage": "scene-plan",
+      "ok": true,
+      "ms": 2234,
+      "note": "4 scenes parsed"
+    },
+    {
+      "stage": "frames",
+      "ok": true,
+      "ms": 0,
+      "note": "4/4 frames, 62 KB total :: b64 image saved (jpg) | b64 image saved (jpg) | b64 image saved (jpg) | b64 image saved (jpg)"
+    },
+    {
+      "stage": "render",
+      "ok": true,
+      "ms": 0,
+      "note": "ffmpeg exit 0, ~4s (ffmpeg version 7.1.1 Copyright (c) 2000-2025 the FFmpeg developers\n  built with )"
+    }
+  ],
+  "code": {
+    "provider": "zai",
+    "servedModel": "zai/glm-4-plus",
+    "text": "```python\ndef sort_stack(nums):\n    \"\"\"\n    Sorts a list using only one temporary stack (stack-sort algorithm).\n\n    Args:\n        nums: A list of numbers.\n\n    Returns:\n        A new list containing the sorted elements.\n    \"\"\"\n    if not nums:\n        return []\n\n    # Create the main stack and a temporary stack\n    main_stack = []\n    temp_stack = []\n\n    # Push all elements from the input list onto the main stack\n    for num in nums:\n        main_stack.append(num)\n\n    # Iterate through the main stack until it is empty\n    while main_stack:\n        # Get the top element from the main stack\n        current_element = main_stack.pop()\n\n        # While the temporary stack is not empty and its top element is greater than the current element\n        while temp_stack and temp_stack[-1] > current_element:\n            # Pop from the temporary stack and push it back to the main stack\n            main_stack.append(temp_stack.pop())\n\n        # Push the current element onto the temporary stack\n        temp_stack.append(current_element)\n\n    # The temporary stack now holds the sorted elements in ascending order\n    return temp_stack\n\n```\n1. Initial state: main_stack = [3, 7, 1, 4], temp_stack"
+  },
+  "scenes": [
+    {
+      "scene": "Two stacks with main_stack containing [3, 7, 1, 4] and temp_stack empty on a dark background",
+      "caption": "Initial state: unsorted elements in main stack"
+    },
+    {
+      "scene": "Two stacks with main_stack containing [3, 7, 1] and temp_stack containing [4] on a dark background",
+      "caption": "First element moved: 4 placed in temp stack"
+    },
+    {
+      "scene": "Two stacks with main_stack containing [3, 7, 4] and temp_stack containing [1] on a dark background",
+      "caption": "Second element moved: 1 placed in temp stack after moving 4 back"
+    },
+    {
+      "scene": "Two stacks with main_stack empty and temp_stack containing [1, 3, 4, 7] on a dark background",
+      "caption": "Final state: sorted stack in temp stack"
+    }
+  ],
+  "framesOk": 4,
+  "framesBytes": 63379,
+  "video": {
+    "rendered": true,
+    "durationS": 4
+  },
+  "totalMs": 116478,
+  "note": "code-to-video benchmark: auto writes the algorithm, scene-plan JSON, real flux/sdxl frames, ffmpeg MP4 stitch; every stage scored executed-style"
+}

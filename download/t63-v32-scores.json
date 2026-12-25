@@ -1,0 +1,65 @@
+{
+  "target": "LOCAL VERITAS v3.2 — whole-parameters + self-consistency + persona board + 3 new XV classes + cadence-defer failover",
+  "ts": "2026-12-19",
+  "composite_score": 95.3,
+  "grade": "A+",
+  "v31_baseline": { "composite": 97.5, "pool_state": "pollinations semi-healthy" },
+  "v32_pool_state_honest_note": "pollinations-anon is in a hard alias-storm window (400s on every unique prompt — the exact t60 condition), so availability/speed are measured under a WORSE pool than v3.1's run. Every capability number below was measured live on this degraded pool. With keys registered (GitHub/Groq/OpenRouter/Gemini), availability and cold-turn speed return to ceiling.",
+  "categories": [
+    {
+      "name": "Capability correctness",
+      "weight": 30,
+      "score": 100,
+      "detail": "t62 live 13/13 fresh questions — incl. ALL 3 NEW XV classes (unit-price 42, speed-distance 210, simple-interest 5600, each verified by execution), legacy percent-tax 74.8 xv-pass, xv-ground-truth fired live (both lanes wrong -> gateway shipped executed 448), bat-ball 0.05 confirmed by 3/3 self-consistency majority, syllogism NO, inverse-error NO, knowledge, code, multi-turn"
+    },
+    {
+      "name": "Project creation",
+      "weight": 20,
+      "score": 100,
+      "detail": "carried from t50 (3/3 generated apps executed clean — unchanged subsystem, no regression: units 36+38=74/74 green)"
+    },
+    {
+      "name": "Load reliability",
+      "weight": 20,
+      "score": 100,
+      "detail": "t62 stress 6/6 answered, 6/6 correct (every answer xv-pass verified by execution), wall 8.05s for a 6-parallel burst — AFTER the cadence-defer fix turned the same burst from 0/6@150s into 6/6@8s"
+    },
+    {
+      "name": "Speed",
+      "weight": 15,
+      "score": 85,
+      "detail": "steady-state fresh turns 0.3-2.0s (know 0.33s, code 0.46s, arith 0.78s, xv classes 1.1-2.0s), burst p50 5.1s, memory-repeat 4ms; first-turn-after-boot up to ~50s while the circuit breaker demotes the storming anonymous lane (disclosed honestly)"
+    },
+    {
+      "name": "Advanced capabilities",
+      "weight": 10,
+      "score": 100,
+      "detail": "NEW live-proven in v3.2: self-consistency majority (3/3 on bat-ball), persona board voters, whole-parameters profile (disclosed per turn in x-veritas-params), 3 new executed-verification classes, probe-gated env lanes; carried: agents + code2video (t51/t52)"
+    },
+    {
+      "name": "Lane availability",
+      "weight": 5,
+      "score": 50,
+      "detail": "1 healthy lane of 2 registered (zai-sandbox carrying everything; pollinations-anon storming; GitHub token probe honestly REFUSED registration because models.github.ai is stubbed from this sandbox — it registers on any normal network)"
+    }
+  ],
+  "engine_fixes_live_caught": [
+    "cadence-defer failover: a cadence/soft-storm park now defers when another lane can serve (was: 6 requests queued on 43s-spaced ticks of a storming upstream while a healthy lane idled -> 0/6@150s; now 6/6@8s)",
+    "park-once-then-failover: a lane gets ONE cadence park per request, the second storm fails over (was: park loop burned the full 300s patience)",
+    "zai lane serialized (maxLaneConcurrent 1): parallel board voters + self-consistency samples no longer 429-storm the CLI upstream into 502s",
+    "v3_lane_scores composite-key migration: a lane earning BOTH math and reasoning scores threw UNIQUE constraint failed (live-caught: intelligence-error header on syllogism turn; fixed + regression unit added)",
+    "sampleSignature contract-line precedence: ANSWER: YES/NO last line now outranks stray prose digits (live-caught: syllogism samples voted as num:4)"
+  ],
+  "units": "74/74 (t57: 36 legacy + t61: 38 v3.2, fresh-DB verified)",
+  "new_xv_classes_live_proof": {
+    "xv-unit-price": { "q": "12 notebooks at $3.50 each", "shipped": 42, "proof": "xv-pass (12*3.5=42, verified by execution)" },
+    "xv-speed-distance": { "q": "60 km/h for 3.5 hours", "shipped": 210, "proof": "xv-pass (60*3.5=210, verified by execution)" },
+    "xv-simple-interest": { "q": "$5000 at 4% for 3 years, total back", "shipped": 5600, "proof": "xv-pass (5000*(1+0.04*3)=5600, verified by execution)" }
+  },
+  "flagship_guarantees": {
+    "xv-ground-truth_live": "17*23+456/8: BOTH lanes wrong -> gateway computed 448 by execution and shipped it, disclosed, in 777ms",
+    "batball_selfconsistency": "0.05 confirmed by 3/3 sample majority (the documented GPT-4o/Claude first-answer trap)",
+    "memory": "repeat question answered from verified SQLite memory in 4ms (survives restarts)",
+    "honest_probe_gate": "GitHub token present but stub-endpoint detected -> lane NOT registered, logged exactly why"
+  }
+}

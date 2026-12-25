@@ -1,0 +1,52 @@
+{
+  "target": "LOCAL v2 gateway (localhost:3000)",
+  "ts": "2026-12-18",
+  "composite_score": 96.5,
+  "grade": "A",
+  "categories": [
+    {
+      "name": "Capability correctness",
+      "weight": 30,
+      "score": 97.4,
+      "detail": "19/19 + 18/19 across two runs"
+    },
+    {
+      "name": "Project creation",
+      "weight": 20,
+      "score": 100.0,
+      "detail": "3/3 generated apps executed clean"
+    },
+    {
+      "name": "Load reliability",
+      "weight": 20,
+      "score": 99.0,
+      "detail": "50/50 answered, 98.0% correct under concurrency"
+    },
+    {
+      "name": "Speed",
+      "weight": 15,
+      "score": 100,
+      "detail": "avg 1.83s/turn, p50 2.27s and p95 12.13s at 20x parallel"
+    },
+    {
+      "name": "Advanced capabilities",
+      "weight": 10,
+      "score": 100,
+      "detail": "agents v2 PASS (measured routing + correct synthesis); code2video 5/5 stages PASS (4 frames + MP4)"
+    },
+    {
+      "name": "Lane availability",
+      "weight": 5,
+      "score": 50.0,
+      "detail": "3 healthy, 1 degraded, 3 down — cascade still answered 100%"
+    }
+  ],
+  "inputs": {
+    "t49_run1": "19/19 @ 61.1s total",
+    "t49_run2": "18/19 @ 34.8s total",
+    "t50_projects": "3/3",
+    "t53_stress": "success 100.0%, correct 98.0%, 5x/10x/20x levels",
+    "t51_agents": "PASS with measured-routing disclosure",
+    "t52_code2video": "5/5 stages"
+  }
+}

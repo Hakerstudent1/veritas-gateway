@@ -1,0 +1,50 @@
+{
+  "answered": 6,
+  "correct": 6,
+  "of": 6,
+  "wallMs": 8053,
+  "per": [
+    {
+      "i": 0,
+      "ok": true,
+      "ms": 5151,
+      "veritas": "xv-pass (21 * 6=126, verified by execution)",
+      "excerpt": "126\nRESULT: 126"
+    },
+    {
+      "i": 1,
+      "ok": true,
+      "ms": 5502,
+      "veritas": "xv-pass (28 * 9=252, verified by execution)",
+      "excerpt": "RESULT: 252"
+    },
+    {
+      "i": 2,
+      "ok": true,
+      "ms": 1406,
+      "veritas": "xv-pass (35 * 12=420, verified by execution)",
+      "excerpt": "420\nRESULT: 420"
+    },
+    {
+      "i": 3,
+      "ok": true,
+      "ms": 5954,
+      "veritas": "xv-pass (42 * 15=630, verified by execution)",
+      "excerpt": "630\nRESULT: 630"
+    },
+    {
+      "i": 4,
+      "ok": true,
+      "ms": 8029,
+      "veritas": "xv-pass (49 * 18=882, verified by execution)",
+      "excerpt": "RESULT: 882"
+    },
+    {
+      "i": 5,
+      "ok": true,
+      "ms": 4648,
+      "veritas": "xv-pass (56 * 21=1176, verified by execution)",
+      "excerpt": "1176\nRESULT: 1176"
+    }
+  ]
+}

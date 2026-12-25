@@ -1,0 +1,67 @@
+{
+  "auto_math": [
+    {
+      "ok": true,
+      "ans": "448",
+      "s": 1.2,
+      "http": 200
+    },
+    {
+      "ok": true,
+      "ans": "448",
+      "s": 0.8,
+      "http": 200
+    },
+    {
+      "ok": true,
+      "ans": "448",
+      "s": 1.7,
+      "http": 200
+    },
+    {
+      "ok": true,
+      "ans": "448",
+      "s": 1.0,
+      "http": 200
+    },
+    {
+      "ok": true,
+      "ans": "448",
+      "s": 0.7,
+      "http": 200
+    }
+  ],
+  "tools": {
+    "ok": true,
+    "s": 1.0
+  },
+  "code": {
+    "passed": 9,
+    "total": 9,
+    "s": 2.0
+  },
+  "needle": {
+    "ok": true,
+    "s": 1.8
+  },
+  "agents_v2": {
+    "ok": true,
+    "total_s": 17.0,
+    "subs": [
+      {
+        "tag": "math",
+        "lane": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+        "ok": true,
+        "because": "measured math score 1.00 (auto-cap ledger)"
+      },
+      {
+        "tag": "code",
+        "lane": "kilo/kilo-auto/free",
+        "ok": true,
+        "because": "no measurement for code — rotation fallback"
+      }
+    ],
+    "synthesis_chars": 628,
+    "synthesis_has_burn_rate": true
+  }
+}

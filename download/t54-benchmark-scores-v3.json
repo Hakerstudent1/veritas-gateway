@@ -1,0 +1,61 @@
+{
+  "target": "LOCAL v3 gateway (AUTO v3 intelligence layer)",
+  "ts": "2026-12-18",
+  "composite_score": 97.5,
+  "grade": "A+",
+  "v2_baseline": {
+    "t49": "18/19",
+    "adversarial": "untested",
+    "stress_correct": 98.0,
+    "note": "reason-logic FAIL; no verification/consensus/cache"
+  },
+  "v3_final": {
+    "t49": "19/19 @ 41.0s (repeat qs 0.01s cache)",
+    "t56_adversarial": "9/10 historical lane-breakers; live-catch xv-fixed 499.5->448",
+    "t53_stress": "30/30 answered, 100.0% correct, p50 0.98s @10x",
+    "mechanisms_live": [
+      "xv-pass",
+      "xv-fixed",
+      "consensus-2of3",
+      "cache-hit"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Capability correctness",
+      "weight": 30,
+      "score": 96.6,
+      "detail": "t49 19/19 + adversarial 9/10 (both executed-verified)"
+    },
+    {
+      "name": "Project creation",
+      "weight": 20,
+      "score": 100.0,
+      "detail": "3/3 generated apps executed clean"
+    },
+    {
+      "name": "Load reliability",
+      "weight": 20,
+      "score": 100.0,
+      "detail": "v3 stress 30/30 answered, 100.0% correct under concurrency"
+    },
+    {
+      "name": "Speed",
+      "weight": 15,
+      "score": 100,
+      "detail": "avg 2.16s cold turn, p50 0.98s @10x with cache, repeat qs 0.01s"
+    },
+    {
+      "name": "Advanced capabilities",
+      "weight": 10,
+      "score": 100,
+      "detail": "agents + code2video 5/5 + XV/board/cache all live-proven"
+    },
+    {
+      "name": "Lane availability",
+      "weight": 5,
+      "score": 71.4,
+      "detail": "3 healthy + 4 degraded(cooling); cascade + XV kept answers correct"
+    }
+  ]
+}

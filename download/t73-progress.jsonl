@@ -1,0 +1,10 @@
+{"id":"loop-call-1","pass":true,"note":"calc call synthesized (6*7), finish tool_calls, 4808ms","ms":4808}
+{"id":"loop-final","pass":true,"note":"tool result 42 fed back → model concluded \"42\" (404ms) — full agent round-trip over free lanes","ms":404}
+{"id":"stream-tool-call","pass":true,"note":"tool_calls delta chunks: 1 (indexes [0]) finish=tool_calls (497ms)","ms":497,"indexes":[0]}
+{"id":"stream-one-finish","pass":true,"note":"exactly ONE finish_reason chunk = \"tool_calls\" (v4.1 bug: trailing \"stop\" after tool_calls killed agent loops)"}
+{"id":"stream-distinct-index","pass":true,"note":"all tool_calls chunks carry valid non-negative indexes (1 chunk(s))"}
+{"id":"stream-include-usage","pass":true,"note":"usage chunk synthesized (completion_tokens=1) + single [DONE]"}
+{"id":"tool-choice-required","pass":true,"note":"tool_choice:\"required\" honored → synthesized read_file call despite a chatty prompt (520ms)","ms":520}
+{"id":"abort-survives","pass":true,"note":"stream aborted mid-generation → process alive, follow-up turn served (STILL-ALIVE-mxusm78ue…), lanes: pollinations-anon(cooling 0s), zai-sandbox(cooling 0s)"}
+{"id":"v1-mirror","pass":true,"note":"/v1/models (6 models) + /v1/chat/completions both serve (OpenCode baseURL dialect)"}
+{"id":"parallel-agents","pass":true,"note":"4/4 parallel agent turns produced calls [10+1, 20+2, 30+3, 40+4] in 30723ms total","totalMs":30723}

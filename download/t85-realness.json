@@ -1,0 +1,44 @@
+[
+  {
+    "probe": "coding",
+    "verdict": "PASS",
+    "detail": "model code EXECUTED; stdout: MMXXVI\nMCMXCIV\nMMMCMXCIX; expected: MMXXVI\nMCMXCIV\nMMMCMXCIX",
+    "artifact": "roman_from_model.py + coding_stdout.txt"
+  },
+  {
+    "probe": "math",
+    "verdict": "PASS",
+    "detail": "suite-computed truth=1060, model=1060",
+    "artifact": "math_reply.md"
+  },
+  {
+    "probe": "chat",
+    "verdict": "PASS",
+    "detail": "turn-3 recall: \"BLUE-FALCON-47\"",
+    "artifact": "chat_turn3.txt"
+  },
+  {
+    "probe": "image",
+    "verdict": "PASS",
+    "detail": "PIL: JPEG 768x768 variance_ok=True; model=image-fast",
+    "artifact": "image_from_model.jpg"
+  },
+  {
+    "probe": "video",
+    "verdict": "PASS",
+    "detail": "ffprobe: codec=h264 frames=144 dur=6s (honest class: storyboarded animation, not frontier); model=motion-1",
+    "artifact": "video_from_model.mp4"
+  },
+  {
+    "probe": "voice",
+    "verdict": "PASS",
+    "detail": "header=ID3, duration=5.015500s (espeak-ng+ffmpeg, honestly labeled); model=voice-1",
+    "artifact": "voice_from_model.mp3"
+  },
+  {
+    "probe": "identity",
+    "verdict": "DISCLOSED",
+    "detail": "engine identity served by /v1/soul and x-veritas-family header on every reply — realness by evidence, not branding",
+    "artifact": "identity_soul.json"
+  }
+]

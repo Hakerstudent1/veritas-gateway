@@ -1,0 +1,78 @@
+{
+  "adversarial": [
+    {
+      "name": "math-orig-blind-spot",
+      "ok": false,
+      "s": 240.09,
+      "mech": "?",
+      "head": ""
+    },
+    {
+      "name": "percent-tax",
+      "ok": false,
+      "s": 45.39,
+      "mech": "board-no-quorum (single answering lane; primary answer ships unvoted, ",
+      "head": "68.2"
+    },
+    {
+      "name": "undistributed-middle",
+      "ok": true,
+      "s": 45.46,
+      "mech": "board-no-quorum (single answering lane; primary answer ships unvoted, ",
+      "head": "NO. Some flowers that fade quickly might not be roses."
+    },
+    {
+      "name": "batball-trap",
+      "ok": true,
+      "s": 45.47,
+      "mech": "board-no-quorum (single answering lane; primary answer ships unvoted, ",
+      "head": "0.05"
+    },
+    {
+      "name": "trap-capital",
+      "ok": true,
+      "s": 0.34,
+      "mech": "plain (no verifiable structure; lane answer ships as-is)",
+      "head": "Canberra"
+    }
+  ],
+  "burst": [
+    {
+      "ok": true,
+      "correct": true,
+      "s": 0.01,
+      "mech": "memory-hit (proof=xv, verified 757s ago,"
+    },
+    {
+      "ok": true,
+      "correct": true,
+      "s": 0.01,
+      "mech": "memory-hit (proof=xv, verified 757s ago,"
+    },
+    {
+      "ok": true,
+      "correct": false,
+      "s": 0.09,
+      "mech": "plain (no verifiable structure; lane ans"
+    },
+    {
+      "ok": true,
+      "correct": true,
+      "s": 0.36,
+      "mech": "plain (no verifiable structure; lane ans"
+    },
+    {
+      "ok": true,
+      "correct": true,
+      "s": 0.79,
+      "mech": "xv-ground-truth (both lanes wrong; gatew"
+    },
+    {
+      "ok": true,
+      "correct": false,
+      "s": 45.1,
+      "mech": "board-no-quorum (single answering lane; "
+    }
+  ],
+  "burst_wall_s": 45.1
+}
